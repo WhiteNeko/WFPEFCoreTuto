@@ -2,7 +2,7 @@
 
 namespace WPFEFC;
 
-public class ProductionContext : DbContext
+public class ProductContext : DbContext
 {
     // Map product and category to database
     public DbSet<Product> Products { get; set; }
